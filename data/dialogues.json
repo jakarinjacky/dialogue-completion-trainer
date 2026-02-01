@@ -1,0 +1,52 @@
+{
+  "Easy": [
+    {
+      "situation": "ร้านอาหาร",
+      "question": "Waiter: What would you like to drink?\nYou: ____",
+      "choices": [
+        "I want water",
+        "Goodbye",
+        "No problem"
+      ],
+      "answer": "I want water",
+      "explain": "เป็นคำตอบที่เหมาะกับสถานการณ์"
+    },
+    {
+      "situation": "aa",
+      "question": "aaa",
+      "choices": [
+        "sss",
+        "ddd",
+        "fff"
+      ],
+      "answer": "sss",
+      "explain": "Added from menu"
+    }
+  ],
+  "Medium": [
+    {
+      "situation": "สัมภาษณ์งาน",
+      "question": "Interviewer: Why should we hire you?\nYou: ____",
+      "choices": [
+        "Because I am hardworking and fast learner",
+        "I don’t know",
+        "Go away"
+      ],
+      "answer": "Because I am hardworking and fast learner",
+      "explain": "เป็นคำตอบสุภาพและเหมาะสม"
+    }
+  ],
+  "Hard": [
+    {
+      "situation": "การแก้ปัญหาเฉพาะหน้า",
+      "question": "Client: The system is down, what will you do?\nYou: ____",
+      "choices": [
+        "I will check the logs and fix it immediately",
+        "Not my problem",
+        "I quit"
+      ],
+      "answer": "I will check the logs and fix it immediately",
+      "explain": "เป็นคำตอบเชิงแก้ปัญหา"
+    }
+  ]
+}
