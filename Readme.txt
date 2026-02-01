@@ -41,3 +41,17 @@
 ---
 
 ## 📂 Project Structure
+dialogue_trainer/
+│ app.py
+│ database.db
+├─ gui/
+├─ logic/
+└─ data/dialogues.json
+
+---
+
+## ▶ Run
+```bash
+pip install customtkinter pillow matplotlib
+python app.py
+
